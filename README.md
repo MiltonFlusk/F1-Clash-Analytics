@@ -216,41 +216,26 @@ Users can download:
 
 ## 8. Project Structure
 
-```text
+
 F1-Clash-Analytics/
 │
 ├── src/
-│   ├── build_driver_recognition.py
-│   ├── build_final_workbook.py
-│   ├── extract_all_numeric_records.py
-│   ├── test_data_integrity.py
-│   ├── test_error_detection.py
-│   ├── test_weighted_rating.py
-│   └── ... additional extraction, OCR,
-│       validation and diagnostic scripts
+│   └── Extraction, OCR, validation and diagnostic scripts
+│
+├── tests/
+│   └── test_validation_scripts.py
 │
 ├── public/
 │   ├── app.py
 │   ├── F1_Clash_Analytics_Final.xlsx
 │   ├── requirements.txt
-│   │
 │   └── data/
 │       └── processed/
 │           └── extracted/
-│               ├── driver_name_candidates.csv
-│               ├── driver_recognition_dictionary.csv
-│               ├── final_numeric_extraction.csv
-│               └── final_numeric_review.csv
 │
 ├── .gitignore
-└── README.md
-```
-
-The `src/` directory contains the Python scripts developed for extraction, image processing, driver recognition, validation, diagnostics and workbook generation.
-
-The `public/` directory contains the Streamlit application and the processed datasets required by the published dashboard.
-
-Raw screenshots, intermediate processing files and local development environments are excluded from the public repository.
+├── README.md
+└── requirements-dev.txt
 
 ## 9. Installation and Execution
 
