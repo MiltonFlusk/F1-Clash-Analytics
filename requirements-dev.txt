@@ -1,0 +1,4 @@
+-r public/requirements.txt
+
+# Development and testing
+pytest==9.2.0
