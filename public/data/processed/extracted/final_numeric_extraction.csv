@@ -1,0 +1,641 @@
+screenshot,attribute,crop_type,raw_primary,value_primary,raw_secondary,value_secondary,note,final_value,status
+130431,Overtaking,Left_Rating,24,24.0,24,24.0,,24,OCR_AGREEMENT
+130431,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130431,Overtaking,Left_Difference,12,12.0,12,12.0,sign=+;glyphs=2,12,USER_CONFIRMED
+130431,Overtaking,Right_Difference,,,,,sign=+;glyphs=1,6,USER_CONFIRMED
+130431,Defending,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130431,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130431,Defending,Left_Difference,10,10.0,1,,sign=+;glyphs=2,10,USER_CONFIRMED
+130431,Defending,Right_Difference,7,7.0,7,7.0,sign=+;glyphs=1,7,OCR_AGREEMENT
+130431,Qualifying,Left_Rating,38,38.0,38,38.0,,38,OCR_AGREEMENT
+130431,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130431,Qualifying,Left_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130431,Qualifying,Right_Difference,6,-6.0,6,-6.0,sign=-;glyphs=1,-6,OCR_AGREEMENT
+130431,Race Start,Left_Rating,19,19.0,19,19.0,,19,OCR_AGREEMENT
+130431,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130431,Race Start,Left_Difference,10,10.0,1,,sign=+;glyphs=2,10,USER_CONFIRMED
+130431,Race Start,Right_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,OCR_AGREEMENT
+130431,Tyre Management,Left_Rating,33,33.0,33,33.0,,33,OCR_AGREEMENT
+130431,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130431,Tyre Management,Left_Difference,1,1.0,1,1.0,sign=+;glyphs=1,1,USER_CONFIRMED
+130431,Tyre Management,Right_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130440,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130440,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130440,Overtaking,Left_Difference,,,,,"SIGN_UNCLEAR(teal=0,red=0)",0,USER_CONFIRMED
+130440,Overtaking,Right_Difference,,,,,sign=+;glyphs=1,6,USER_CONFIRMED
+130440,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130440,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130440,Defending,Left_Difference,13,-13.0,13,-13.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130440,Defending,Right_Difference,6,-6.0,6,-6.0,sign=-;glyphs=1,-6,USER_CONFIRMED
+130440,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130440,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130440,Qualifying,Left_Difference,16,16.0,1,,sign=+;glyphs=2,16,USER_CONFIRMED
+130440,Qualifying,Right_Difference,10,10.0,1,,sign=+;glyphs=2,10,USER_CONFIRMED
+130440,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130440,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130440,Race Start,Left_Difference,2,,12,12.0,sign=+;glyphs=2,12,USER_CONFIRMED
+130440,Race Start,Right_Difference,7,7.0,7,7.0,sign=+;glyphs=1,7,USER_CONFIRMED
+130440,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130440,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130440,Tyre Management,Left_Difference,4,-4.0,4,-4.0,sign=-;glyphs=1,-3,USER_CONFIRMED
+130440,Tyre Management,Right_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130447,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130447,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130447,Overtaking,Left_Difference,2,-2.0,2,-2.0,sign=-;glyphs=1,-2,USER_CONFIRMED
+130447,Overtaking,Right_Difference,,,,,sign=+;glyphs=1,4,USER_CONFIRMED
+130447,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130447,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130447,Defending,Left_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130447,Defending,Right_Difference,2,-2.0,2,-2.0,sign=-;glyphs=1,-2,USER_CONFIRMED
+130447,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130447,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130447,Qualifying,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130447,Qualifying,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130447,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130447,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130447,Race Start,Left_Difference,10,10.0,1,,sign=+;glyphs=2,10,USER_CONFIRMED
+130447,Race Start,Right_Difference,5,5.0,5,5.0,sign=+;glyphs=1,5,USER_CONFIRMED
+130447,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130447,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130447,Tyre Management,Left_Difference,,,,,sign=+;glyphs=1,9,USER_CONFIRMED
+130447,Tyre Management,Right_Difference,4,4.0,4,4.0,sign=+;glyphs=1,4,USER_CONFIRMED
+130452,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130452,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130452,Overtaking,Left_Difference,2,-2.0,2,-2.0,sign=-;glyphs=1,-2,USER_CONFIRMED
+130452,Overtaking,Right_Difference,,,,,sign=+;glyphs=1,4,USER_CONFIRMED
+130452,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130452,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130452,Defending,Left_Difference,,,,,sign=-;glyphs=1,-1,USER_CONFIRMED
+130452,Defending,Right_Difference,,,,,sign=+;glyphs=1,6,USER_CONFIRMED
+130452,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130452,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130452,Qualifying,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130452,Qualifying,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130452,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130452,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130452,Race Start,Left_Difference,7,-7.0,7,-7.0,sign=-;glyphs=1,-7,USER_CONFIRMED
+130452,Race Start,Right_Difference,12,-12.0,1,,sign=-;glyphs=2,-12,USER_CONFIRMED
+130452,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130452,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130452,Tyre Management,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130452,Tyre Management,Right_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130457,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130457,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130457,Overtaking,Left_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130457,Overtaking,Right_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130457,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130457,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130457,Defending,Left_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130457,Defending,Right_Difference,,,,,sign=-;glyphs=1,-2,USER_CONFIRMED
+130457,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130457,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130457,Qualifying,Left_Difference,,,,,sign=+;glyphs=1,8,USER_CONFIRMED
+130457,Qualifying,Right_Difference,2,2.0,2,2.0,sign=+;glyphs=1,2,USER_CONFIRMED
+130457,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130457,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130457,Race Start,Left_Difference,7,-7.0,7,-7.0,sign=-;glyphs=1,-7,USER_CONFIRMED
+130457,Race Start,Right_Difference,12,-12.0,1,,sign=-;glyphs=2,-12,USER_CONFIRMED
+130457,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130457,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130457,Tyre Management,Left_Difference,,,,,"SIGN_UNCLEAR(teal=0,red=0)",0,USER_CONFIRMED
+130457,Tyre Management,Right_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130502,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130502,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130502,Overtaking,Left_Difference,,,,,sign=+;glyphs=1,4,USER_CONFIRMED
+130502,Overtaking,Right_Difference,10,10.0,1,,sign=+;glyphs=2,10,USER_CONFIRMED
+130502,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130502,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130502,Defending,Left_Difference,1,,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130502,Defending,Right_Difference,1,,1,,sign=-;glyphs=2,-11,USER_CONFIRMED
+130502,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130502,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130502,Qualifying,Left_Difference,1,1.0,1,1.0,sign=+;glyphs=1,1,USER_CONFIRMED
+130502,Qualifying,Right_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130502,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130502,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130502,Race Start,Left_Difference,,,,,sign=+;glyphs=1,6,USER_CONFIRMED
+130502,Race Start,Right_Difference,,,,,sign=+;glyphs=1,1,USER_CONFIRMED
+130502,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130502,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130502,Tyre Management,Left_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130502,Tyre Management,Right_Difference,13,-13.0,15,-15.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130508,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130508,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130508,Overtaking,Left_Difference,13,-13.0,13,-13.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130508,Overtaking,Right_Difference,7,-7.0,7,-7.0,sign=-;glyphs=1,-7,USER_CONFIRMED
+130508,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130508,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130508,Defending,Left_Difference,12,-12.0,12,-12.0,sign=-;glyphs=2,-12,USER_CONFIRMED
+130508,Defending,Right_Difference,,,,,sign=-;glyphs=1,-5,USER_CONFIRMED
+130508,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130508,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130508,Qualifying,Left_Difference,,,,,sign=+;glyphs=1,4,USER_CONFIRMED
+130508,Qualifying,Right_Difference,,,,,sign=-;glyphs=1,-2,USER_CONFIRMED
+130508,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130508,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130508,Race Start,Left_Difference,1,1.0,1,1.0,sign=+;glyphs=1,1,USER_CONFIRMED
+130508,Race Start,Right_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130508,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130508,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130508,Tyre Management,Left_Difference,3,3.0,3,3.0,sign=+;glyphs=1,3,USER_CONFIRMED
+130508,Tyre Management,Right_Difference,2,-2.0,2,-2.0,sign=-;glyphs=1,-2,USER_CONFIRMED
+130512,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130512,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130512,Overtaking,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130512,Overtaking,Right_Difference,2,2.0,2,2.0,sign=+;glyphs=1,2,USER_CONFIRMED
+130512,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130512,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130512,Defending,Left_Difference,2,-2.0,2,-2.0,sign=-;glyphs=1,-2,USER_CONFIRMED
+130512,Defending,Right_Difference,5,5.0,5,5.0,sign=+;glyphs=1,5,USER_CONFIRMED
+130512,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130512,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130512,Qualifying,Left_Difference,,,,,sign=+;glyphs=1,5,USER_CONFIRMED
+130512,Qualifying,Right_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130512,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130512,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130512,Race Start,Left_Difference,11,11.0,11,11.0,sign=+;glyphs=2,11,USER_CONFIRMED
+130512,Race Start,Right_Difference,,,,,sign=+;glyphs=1,6,USER_CONFIRMED
+130512,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130512,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130512,Tyre Management,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130512,Tyre Management,Right_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130515,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130515,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130515,Overtaking,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130515,Overtaking,Right_Difference,2,2.0,2,2.0,sign=+;glyphs=1,2,USER_CONFIRMED
+130515,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130515,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130515,Defending,Left_Difference,,,,,sign=-;glyphs=1,-6,USER_CONFIRMED
+130515,Defending,Right_Difference,1,1.0,1,1.0,sign=+;glyphs=1,1,USER_CONFIRMED
+130515,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130515,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130515,Qualifying,Left_Difference,2,-2.0,2,-2.0,sign=-;glyphs=1,-2,USER_CONFIRMED
+130515,Qualifying,Right_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130515,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130515,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130515,Race Start,Left_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130515,Race Start,Right_Difference,,,,,sign=-;glyphs=1,-6,USER_CONFIRMED
+130515,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130515,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130515,Tyre Management,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130515,Tyre Management,Right_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130519,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130519,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130519,Overtaking,Left_Difference,11,-11.0,11,-11.0,sign=-;glyphs=2,-11,USER_CONFIRMED
+130519,Overtaking,Right_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130519,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130519,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130519,Defending,Left_Difference,24,-24.0,2,,sign=-;glyphs=2,-24,USER_CONFIRMED
+130519,Defending,Right_Difference,17,-17.0,7,,sign=-;glyphs=2,-17,USER_CONFIRMED
+130519,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130519,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130519,Qualifying,Left_Difference,,,,,"SIGN_UNCLEAR(teal=0,red=0)",0,USER_CONFIRMED
+130519,Qualifying,Right_Difference,6,-6.0,6,-6.0,sign=-;glyphs=1,-6,USER_CONFIRMED
+130519,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130519,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130519,Race Start,Left_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130519,Race Start,Right_Difference,14,-14.0,1,,sign=-;glyphs=2,-14,USER_CONFIRMED
+130519,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130519,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130519,Tyre Management,Left_Difference,1,1.0,1,1.0,sign=+;glyphs=1,1,USER_CONFIRMED
+130519,Tyre Management,Right_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130523,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130523,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130523,Overtaking,Left_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130523,Overtaking,Right_Difference,5,5.0,5,5.0,sign=+;glyphs=1,5,USER_CONFIRMED
+130523,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130523,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130523,Defending,Left_Difference,14,-14.0,1,,sign=-;glyphs=2,-14,USER_CONFIRMED
+130523,Defending,Right_Difference,7,-7.0,7,-7.0,sign=-;glyphs=1,-7,USER_CONFIRMED
+130523,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130523,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130523,Qualifying,Left_Difference,10,10.0,1,,sign=+;glyphs=2,10,USER_CONFIRMED
+130523,Qualifying,Right_Difference,4,4.0,4,4.0,sign=+;glyphs=1,4,USER_CONFIRMED
+130523,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130523,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130523,Race Start,Left_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130523,Race Start,Right_Difference,14,-14.0,1,,sign=-;glyphs=2,-14,USER_CONFIRMED
+130523,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130523,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130523,Tyre Management,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130523,Tyre Management,Right_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130526,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130526,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130526,Overtaking,Left_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130526,Overtaking,Right_Difference,,,,,sign=-;glyphs=1,-2,USER_CONFIRMED
+130526,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130526,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130526,Defending,Left_Difference,,,,,sign=-;glyphs=1,-1,USER_CONFIRMED
+130526,Defending,Right_Difference,,,,,sign=+;glyphs=1,6,USER_CONFIRMED
+130526,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130526,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130526,Qualifying,Left_Difference,12,-12.0,12,-12.0,sign=-;glyphs=2,-12,USER_CONFIRMED
+130526,Qualifying,Right_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130526,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130526,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130526,Race Start,Left_Difference,,,,,sign=+;glyphs=1,4,USER_CONFIRMED
+130526,Race Start,Right_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130526,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130526,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130526,Tyre Management,Left_Difference,11,-11.0,11,-11.0,sign=-;glyphs=2,-11,USER_CONFIRMED
+130526,Tyre Management,Right_Difference,16,-16.0,1,,sign=-;glyphs=2,-16,USER_CONFIRMED
+130530,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130530,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130530,Overtaking,Left_Difference,2,2.0,2,2.0,sign=+;glyphs=1,2,USER_CONFIRMED
+130530,Overtaking,Right_Difference,,,,,sign=+;glyphs=1,8,USER_CONFIRMED
+130530,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130530,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130530,Defending,Left_Difference,21,-21.0,2,,sign=-;glyphs=2,-21,USER_CONFIRMED
+130530,Defending,Right_Difference,14,-14.0,14,-14.0,sign=-;glyphs=2,-14,USER_CONFIRMED
+130530,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130530,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130530,Qualifying,Left_Difference,7,-7.0,7,-7.0,sign=-;glyphs=1,-7,USER_CONFIRMED
+130530,Qualifying,Right_Difference,13,-13.0,13,-13.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130530,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130530,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130530,Race Start,Left_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130530,Race Start,Right_Difference,,,,,sign=-;glyphs=1,-6,USER_CONFIRMED
+130530,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130530,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130530,Tyre Management,Left_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130530,Tyre Management,Right_Difference,6,-6.0,6,-6.0,sign=-;glyphs=1,-6,USER_CONFIRMED
+130537,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130537,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130537,Overtaking,Left_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130537,Overtaking,Right_Difference,12,-12.0,1,,sign=-;glyphs=2,-12,USER_CONFIRMED
+130537,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130537,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130537,Defending,Left_Difference,1,,1,,sign=-;glyphs=2,-11,USER_CONFIRMED
+130537,Defending,Right_Difference,4,-4.0,4,-4.0,sign=-;glyphs=1,-4,USER_CONFIRMED
+130537,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130537,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130537,Qualifying,Left_Difference,5,5.0,5,5.0,sign=+;glyphs=1,3,USER_CONFIRMED
+130537,Qualifying,Right_Difference,3,-3.0,3,-3.0,sign=-;glyphs=1,-3,USER_CONFIRMED
+130537,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130537,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130537,Race Start,Left_Difference,,,,,sign=+;glyphs=1,9,USER_CONFIRMED
+130537,Race Start,Right_Difference,,,,,sign=+;glyphs=1,4,USER_CONFIRMED
+130537,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130537,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130537,Tyre Management,Left_Difference,11,-11.0,11,-11.0,sign=-;glyphs=2,-11,USER_CONFIRMED
+130537,Tyre Management,Right_Difference,16,-16.0,1,,sign=-;glyphs=2,-16,USER_CONFIRMED
+130543,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130543,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130543,Overtaking,Left_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130543,Overtaking,Right_Difference,5,5.0,5,5.0,sign=+;glyphs=1,5,USER_CONFIRMED
+130543,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130543,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130543,Defending,Left_Difference,14,-14.0,1,,sign=-;glyphs=2,-14,USER_CONFIRMED
+130543,Defending,Right_Difference,7,-7.0,7,-7.0,sign=-;glyphs=1,-7,USER_CONFIRMED
+130543,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130543,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130543,Qualifying,Left_Difference,,,,,"SIGN_UNCLEAR(teal=0,red=0)",0,USER_CONFIRMED
+130543,Qualifying,Right_Difference,6,-6.0,6,-6.0,sign=-;glyphs=1,-6,USER_CONFIRMED
+130543,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130543,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130543,Race Start,Left_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130543,Race Start,Right_Difference,14,-14.0,1,,sign=-;glyphs=2,-14,USER_CONFIRMED
+130543,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130543,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130543,Tyre Management,Left_Difference,,,,,sign=+;glyphs=1,6,USER_CONFIRMED
+130543,Tyre Management,Right_Difference,1,1.0,1,1.0,sign=+;glyphs=1,1,USER_CONFIRMED
+130548,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130548,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130548,Overtaking,Left_Difference,20,-20.0,2,,sign=-;glyphs=2,-20,USER_CONFIRMED
+130548,Overtaking,Right_Difference,14,-14.0,1,,sign=-;glyphs=2,-14,USER_CONFIRMED
+130548,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130548,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130548,Defending,Left_Difference,13,-13.0,13,-13.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130548,Defending,Right_Difference,6,-6.0,6,-6.0,sign=-;glyphs=1,-6,OCR_AGREEMENT
+130548,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130548,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130548,Qualifying,Left_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130548,Qualifying,Right_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,OCR_AGREEMENT
+130548,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130548,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130548,Race Start,Left_Difference,7,7.0,7,7.0,sign=+;glyphs=1,7,USER_CONFIRMED
+130548,Race Start,Right_Difference,2,2.0,2,2.0,sign=+;glyphs=1,2,OCR_AGREEMENT
+130548,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130548,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130548,Tyre Management,Left_Difference,4,-4.0,4,-4.0,sign=-;glyphs=1,-3,USER_CONFIRMED
+130548,Tyre Management,Right_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130551,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130551,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130551,Overtaking,Left_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130551,Overtaking,Right_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130551,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130551,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130551,Defending,Left_Difference,23,-23.0,23,-23.0,sign=-;glyphs=2,-23,USER_CONFIRMED
+130551,Defending,Right_Difference,16,-16.0,6,,sign=-;glyphs=2,-16,USER_CONFIRMED
+130551,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130551,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130551,Qualifying,Left_Difference,,,,,sign=+;glyphs=1,6,USER_CONFIRMED
+130551,Qualifying,Right_Difference,,,,,"SIGN_UNCLEAR(teal=0,red=0)",0,USER_CONFIRMED
+130551,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130551,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130551,Race Start,Left_Difference,2,2.0,2,2.0,sign=+;glyphs=1,2,USER_CONFIRMED
+130551,Race Start,Right_Difference,3,-3.0,3,-3.0,sign=-;glyphs=1,-3,USER_CONFIRMED
+130551,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130551,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130551,Tyre Management,Left_Difference,13,-13.0,14,-14.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130551,Tyre Management,Right_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130557,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130557,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130557,Overtaking,Left_Difference,19,-19.0,1,,sign=-;glyphs=2,-19,USER_CONFIRMED
+130557,Overtaking,Right_Difference,13,-13.0,13,-13.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130557,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130557,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130557,Defending,Left_Difference,3,-3.0,3,-3.0,sign=-;glyphs=1,-3,USER_CONFIRMED
+130557,Defending,Right_Difference,4,4.0,4,4.0,sign=+;glyphs=1,4,USER_CONFIRMED
+130557,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130557,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130557,Qualifying,Left_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130557,Qualifying,Right_Difference,7,-7.0,7,-7.0,sign=-;glyphs=1,-7,USER_CONFIRMED
+130557,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130557,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130557,Race Start,Left_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130557,Race Start,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130557,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130557,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130557,Tyre Management,Left_Difference,11,-11.0,11,-11.0,sign=-;glyphs=2,-11,USER_CONFIRMED
+130557,Tyre Management,Right_Difference,16,-16.0,1,,sign=-;glyphs=2,-16,USER_CONFIRMED
+130600,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130600,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130600,Overtaking,Left_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130600,Overtaking,Right_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130600,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130600,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130600,Defending,Left_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130600,Defending,Right_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130600,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130600,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130600,Qualifying,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130600,Qualifying,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130600,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130600,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130600,Race Start,Left_Difference,135,,13,-13.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130600,Race Start,Right_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130600,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130600,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130600,Tyre Management,Left_Difference,2,2.0,2,2.0,sign=+;glyphs=1,2,USER_CONFIRMED
+130600,Tyre Management,Right_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-3,USER_CONFIRMED
+130605,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130605,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130605,Overtaking,Left_Difference,,,,,"SIGN_UNCLEAR(teal=0,red=0)",0,USER_CONFIRMED
+130605,Overtaking,Right_Difference,,,,,sign=+;glyphs=1,6,USER_CONFIRMED
+130605,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130605,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130605,Defending,Left_Difference,1,,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130605,Defending,Right_Difference,1,,1,,sign=-;glyphs=2,-11,USER_CONFIRMED
+130605,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130605,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130605,Qualifying,Left_Difference,14,-14.0,1,,sign=-;glyphs=2,-14,USER_CONFIRMED
+130605,Qualifying,Right_Difference,20,-20.0,2,,sign=-;glyphs=2,-20,USER_CONFIRMED
+130605,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130605,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130605,Race Start,Left_Difference,2,2.0,2,2.0,sign=+;glyphs=1,2,USER_CONFIRMED
+130605,Race Start,Right_Difference,3,-3.0,3,-3.0,sign=-;glyphs=1,-3,USER_CONFIRMED
+130605,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130605,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130605,Tyre Management,Left_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130605,Tyre Management,Right_Difference,13,-13.0,15,-15.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130609,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130609,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130609,Overtaking,Left_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130609,Overtaking,Right_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130609,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130609,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130609,Defending,Left_Difference,13,-13.0,13,-13.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130609,Defending,Right_Difference,6,-6.0,6,-6.0,sign=-;glyphs=1,-6,USER_CONFIRMED
+130609,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130609,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130609,Qualifying,Left_Difference,1,1.0,1,1.0,sign=+;glyphs=1,1,USER_CONFIRMED
+130609,Qualifying,Right_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130609,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130609,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130609,Race Start,Left_Difference,135,,13,-13.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130609,Race Start,Right_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130609,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130609,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130609,Tyre Management,Left_Difference,235,,24,-24.0,sign=-;glyphs=2,-23,USER_CONFIRMED
+130609,Tyre Management,Right_Difference,23,-23.0,2,,sign=-;glyphs=2,-28,USER_CONFIRMED
+130612,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130612,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130612,Overtaking,Left_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130612,Overtaking,Right_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130612,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130612,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130612,Defending,Left_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130612,Defending,Right_Difference,1,-1.0,1,-1.0,sign=-;glyphs=1,-1,USER_CONFIRMED
+130612,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130612,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130612,Qualifying,Left_Difference,19,-19.0,1,,sign=-;glyphs=2,-19,USER_CONFIRMED
+130612,Qualifying,Right_Difference,25,-25.0,25,-25.0,sign=-;glyphs=2,-25,USER_CONFIRMED
+130612,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130612,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130612,Race Start,Left_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130612,Race Start,Right_Difference,135,,13,-13.0,sign=-;glyphs=2,-13,USER_CONFIRMED
+130612,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130612,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130612,Tyre Management,Left_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130612,Tyre Management,Right_Difference,25,-25.0,23,-23.0,sign=-;glyphs=2,-23,USER_CONFIRMED
+130616,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130616,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130616,Overtaking,Left_Difference,20,-20.0,2,,sign=-;glyphs=2,-20,USER_CONFIRMED
+130616,Overtaking,Right_Difference,14,-14.0,1,,sign=-;glyphs=2,-14,USER_CONFIRMED
+130616,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130616,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130616,Defending,Left_Difference,1,,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130616,Defending,Right_Difference,1,,1,,sign=-;glyphs=2,-11,USER_CONFIRMED
+130616,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130616,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130616,Qualifying,Left_Difference,,,,,sign=-;glyphs=1,-4,USER_CONFIRMED
+130616,Qualifying,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130616,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130616,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130616,Race Start,Left_Difference,2,2.0,2,2.0,sign=+;glyphs=1,2,USER_CONFIRMED
+130616,Race Start,Right_Difference,3,-3.0,3,-3.0,sign=-;glyphs=1,-3,USER_CONFIRMED
+130616,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130616,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130616,Tyre Management,Left_Difference,235,,24,-24.0,sign=-;glyphs=2,-23,USER_CONFIRMED
+130616,Tyre Management,Right_Difference,23,-23.0,2,,sign=-;glyphs=2,-28,USER_CONFIRMED
+130620,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130620,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130620,Overtaking,Left_Difference,2,-2.0,2,-2.0,sign=-;glyphs=1,-2,USER_CONFIRMED
+130620,Overtaking,Right_Difference,,,,,sign=+;glyphs=1,4,USER_CONFIRMED
+130620,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130620,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130620,Defending,Left_Difference,25,-25.0,2,,sign=-;glyphs=2,-25,USER_CONFIRMED
+130620,Defending,Right_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130620,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130620,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130620,Qualifying,Left_Difference,,,,,sign=-;glyphs=1,-6,USER_CONFIRMED
+130620,Qualifying,Right_Difference,12,-12.0,12,-12.0,sign=-;glyphs=2,-12,USER_CONFIRMED
+130620,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130620,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130620,Race Start,Left_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130620,Race Start,Right_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130620,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130620,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130620,Tyre Management,Left_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130620,Tyre Management,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130625,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130625,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130625,Overtaking,Left_Difference,16,-16.0,1,,sign=-;glyphs=2,-16,USER_CONFIRMED
+130625,Overtaking,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130625,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130625,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130625,Defending,Left_Difference,24,-24.0,2,,sign=-;glyphs=2,-24,USER_CONFIRMED
+130625,Defending,Right_Difference,17,-17.0,7,,sign=-;glyphs=2,-17,USER_CONFIRMED
+130625,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130625,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130625,Qualifying,Left_Difference,19,-19.0,1,,sign=-;glyphs=2,-19,USER_CONFIRMED
+130625,Qualifying,Right_Difference,25,-25.0,25,-25.0,sign=-;glyphs=2,-25,OCR_AGREEMENT
+130625,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130625,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130625,Race Start,Left_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130625,Race Start,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130625,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130625,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130625,Tyre Management,Left_Difference,6,-6.0,6,-6.0,sign=-;glyphs=1,-6,USER_CONFIRMED
+130625,Tyre Management,Right_Difference,11,-11.0,11,-11.0,sign=-;glyphs=2,-11,USER_CONFIRMED
+130631,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130631,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130631,Overtaking,Left_Difference,12,-12.0,12,-12.0,sign=-;glyphs=2,-12,USER_CONFIRMED
+130631,Overtaking,Right_Difference,6,-6.0,6,-6.0,sign=-;glyphs=1,-6,USER_CONFIRMED
+130631,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130631,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130631,Defending,Left_Difference,11,-11.0,,,sign=-;glyphs=2,-11,USER_CONFIRMED
+130631,Defending,Right_Difference,4,-4.0,4,-4.0,sign=-;glyphs=1,-4,USER_CONFIRMED
+130631,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130631,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130631,Qualifying,Left_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130631,Qualifying,Right_Difference,21,-21.0,21,-21.0,sign=-;glyphs=2,-21,USER_CONFIRMED
+130631,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130631,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130631,Race Start,Left_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130631,Race Start,Right_Difference,25,-25.0,23,-23.0,sign=-;glyphs=2,-23,USER_CONFIRMED
+130631,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130631,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130631,Tyre Management,Left_Difference,14,-14.0,1,,sign=-;glyphs=2,-14,USER_CONFIRMED
+130631,Tyre Management,Right_Difference,19,-19.0,1,,sign=-;glyphs=2,-19,USER_CONFIRMED
+130636,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130636,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130636,Overtaking,Left_Difference,21,-21.0,21,-21.0,sign=-;glyphs=2,-21,USER_CONFIRMED
+130636,Overtaking,Right_Difference,1,,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130636,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130636,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130636,Defending,Left_Difference,19,-19.0,1,,sign=-;glyphs=2,-19,USER_CONFIRMED
+130636,Defending,Right_Difference,12,-12.0,2,,sign=-;glyphs=2,-12,USER_CONFIRMED
+130636,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130636,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130636,Qualifying,Left_Difference,2,-2.0,2,-2.0,sign=-;glyphs=1,-2,USER_CONFIRMED
+130636,Qualifying,Right_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130636,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130636,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130636,Race Start,Left_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130636,Race Start,Right_Difference,235,,3,,sign=-;glyphs=2,-23,USER_CONFIRMED
+130636,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130636,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130636,Tyre Management,Left_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130636,Tyre Management,Right_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130641,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130641,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130641,Overtaking,Left_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130641,Overtaking,Right_Difference,,,,,sign=-;glyphs=1,-2,USER_CONFIRMED
+130641,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130641,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130641,Defending,Left_Difference,23,-23.0,2,,sign=-;glyphs=2,-28,USER_CONFIRMED
+130641,Defending,Right_Difference,21,-21.0,1,,sign=-;glyphs=2,-21,USER_CONFIRMED
+130641,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130641,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130641,Qualifying,Left_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130641,Qualifying,Right_Difference,16,-16.0,16,-16.0,sign=-;glyphs=2,-16,USER_CONFIRMED
+130641,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130641,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130641,Race Start,Left_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130641,Race Start,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130641,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130641,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130641,Tyre Management,Left_Difference,19,-19.0,1,,sign=-;glyphs=2,-19,USER_CONFIRMED
+130641,Tyre Management,Right_Difference,24,-24.0,2,,sign=-;glyphs=2,-24,USER_CONFIRMED
+130654,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130654,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130654,Overtaking,Left_Difference,24,-24.0,2,,sign=-;glyphs=2,-24,USER_CONFIRMED
+130654,Overtaking,Right_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130654,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130654,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130654,Defending,Left_Difference,24,-24.0,2,,sign=-;glyphs=2,-24,USER_CONFIRMED
+130654,Defending,Right_Difference,17,-17.0,7,,sign=-;glyphs=2,-17,USER_CONFIRMED
+130654,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130654,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130654,Qualifying,Left_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130654,Qualifying,Right_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130654,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130654,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130654,Race Start,Left_Difference,11,-11.0,11,-11.0,sign=-;glyphs=2,-11,USER_CONFIRMED
+130654,Race Start,Right_Difference,16,-16.0,16,-16.0,sign=-;glyphs=2,-16,USER_CONFIRMED
+130654,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130654,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130654,Tyre Management,Left_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130654,Tyre Management,Right_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130659,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130659,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130659,Overtaking,Left_Difference,21,-21.0,21,-21.0,sign=-;glyphs=2,-21,USER_CONFIRMED
+130659,Overtaking,Right_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130659,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130659,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130659,Defending,Left_Difference,1,,,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130659,Defending,Right_Difference,11,-11.0,11,-11.0,sign=-;glyphs=2,-11,USER_CONFIRMED
+130659,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130659,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130659,Qualifying,Left_Difference,12,-12.0,12,-12.0,sign=-;glyphs=2,-12,USER_CONFIRMED
+130659,Qualifying,Right_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130659,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130659,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130659,Race Start,Left_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130659,Race Start,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130659,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130659,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130659,Tyre Management,Left_Difference,22,-22.0,22,-22.0,sign=-;glyphs=2,-22,USER_CONFIRMED
+130659,Tyre Management,Right_Difference,27,-27.0,27,-27.0,sign=-;glyphs=2,-27,USER_CONFIRMED
+130712,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130712,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130712,Overtaking,Left_Difference,21,-21.0,21,-21.0,sign=-;glyphs=2,-21,USER_CONFIRMED
+130712,Overtaking,Right_Difference,1,,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130712,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130712,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130712,Defending,Left_Difference,1,,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130712,Defending,Right_Difference,1,,1,,sign=-;glyphs=2,-11,USER_CONFIRMED
+130712,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130712,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130712,Qualifying,Left_Difference,12,-12.0,12,-12.0,sign=-;glyphs=2,-12,USER_CONFIRMED
+130712,Qualifying,Right_Difference,18,-18.0,1,,sign=-;glyphs=2,-18,USER_CONFIRMED
+130712,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130712,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130712,Race Start,Left_Difference,5,-5.0,5,-5.0,sign=-;glyphs=1,-5,USER_CONFIRMED
+130712,Race Start,Right_Difference,10,-10.0,1,,sign=-;glyphs=2,-10,USER_CONFIRMED
+130712,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130712,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130712,Tyre Management,Left_Difference,22,-22.0,22,-22.0,sign=-;glyphs=2,-22,USER_CONFIRMED
+130712,Tyre Management,Right_Difference,27,-27.0,27,-27.0,sign=-;glyphs=2,-27,USER_CONFIRMED
+130716,Overtaking,Left_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130716,Overtaking,Right_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130716,Overtaking,Left_Difference,15,-15.0,15,-15.0,sign=-;glyphs=2,-15,USER_CONFIRMED
+130716,Overtaking,Right_Difference,,,,,sign=-;glyphs=1,-9,USER_CONFIRMED
+130716,Defending,Left_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130716,Defending,Right_Rating,32,32.0,32,32.0,,32,OCR_AGREEMENT
+130716,Defending,Left_Difference,,,1,,sign=-;glyphs=2,-15,USER_CONFIRMED
+130716,Defending,Right_Difference,,,,,sign=-;glyphs=1,-8,USER_CONFIRMED
+130716,Qualifying,Left_Rating,30,30.0,30,30.0,,30,OCR_AGREEMENT
+130716,Qualifying,Right_Rating,36,36.0,36,36.0,,36,OCR_AGREEMENT
+130716,Qualifying,Left_Difference,16,-16.0,1,,sign=-;glyphs=2,-16,USER_CONFIRMED
+130716,Qualifying,Right_Difference,22,-22.0,2,,sign=-;glyphs=2,-22,USER_CONFIRMED
+130716,Race Start,Left_Rating,29,29.0,29,29.0,,29,OCR_AGREEMENT
+130716,Race Start,Right_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130716,Race Start,Left_Difference,17,-17.0,1,,sign=-;glyphs=2,-17,USER_CONFIRMED
+130716,Race Start,Right_Difference,22,-22.0,,,sign=-;glyphs=2,-22,USER_CONFIRMED
+130716,Tyre Management,Left_Rating,34,34.0,34,34.0,,34,OCR_AGREEMENT
+130716,Tyre Management,Right_Rating,39,39.0,39,39.0,,39,OCR_AGREEMENT
+130716,Tyre Management,Left_Difference,16,-16.0,16,-16.0,sign=-;glyphs=2,-16,USER_CONFIRMED
+130716,Tyre Management,Right_Difference,21,-21.0,21,-21.0,sign=-;glyphs=2,-21,USER_CONFIRMED
