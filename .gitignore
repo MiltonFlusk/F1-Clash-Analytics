@@ -1,0 +1,35 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary and diagnostic files
+*.log
+*.tmp
+
+# Raw screenshots and intermediate image crops
+data/raw/
+data/processed/numeric_crops_stage3/
+
+# Archives and duplicate working files
+*.zip
+/F1_Clash_Analytics_Final(AutoRecovered).xlsx
+/F1_Clash_Analytics_Final.xlsx
+/F1_Clash_Analytics_Final01.xlsx
+
+# Local development data and diagnostics
+/data/
+contact_sheet_values.tsv
+
+# Local AI assistant configuration
+.agents/
+.claude/
