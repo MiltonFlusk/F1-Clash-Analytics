@@ -216,7 +216,7 @@ Users can download:
 
 ## 8. Project Structure
 
-'''
+```text
 F1-Clash-Analytics/
 │
 ├── src/
@@ -236,8 +236,7 @@ F1-Clash-Analytics/
 ├── .gitignore
 ├── README.md
 └── requirements-dev.txt
-'''
-
+```
 ## 9. Installation and Execution
 
 ### Requirements
